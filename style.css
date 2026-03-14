@@ -1,0 +1,91 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.background-container{
+    background-image:url("best.jpg");
+    background-size: cover;
+    height:100vh;
+    width:100vw;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+}
+.box{
+    height:500px;
+    width:500px;
+  background: rgba(255, 220, 210, 0.25);
+  backdrop-filter: blur(20px) saturate(140%) brightness(1.05);
+  -webkit-backdrop-filter: blur(20px) saturate(140%) brightness(1.05);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  display:flex;
+  flex-direction:row;
+}
+.time{
+    width:50%;
+    background-color:aqua;
+    height:100%;
+}
+#hours{
+    font-size:150px;
+    text-align:center;
+    height:120px;
+    
+}
+#colon{
+     font-size:150px;
+    text-align:center;
+    height:140px;
+}
+#minutes{
+     font-size:150px;
+    text-align:center;
+}
+#dat{
+    font-size:30px;
+     height:50px;
+     text-align:center;
+     margin-top:100px;
+     display:inline-block;
+     margin-right:10px;
+
+}
+#Month{
+    font-size:30px;
+     height:50px;
+     text-align:center;
+     margin-top:100px;
+     display:inline-block;
+}
+#year{
+    font-size:30px;
+     height:120px;
+}
+     
+.date{
+    width:50%;
+    height:100%;
+    text-align:center;
+
+
+}
+#day{
+     font-size:30px;
+     height:50px;
+    
+
+}
+#sec{
+     font-size:30px;
+     height:120px;
+}
+#ampm{
+    font-size:30px;
+     height:50px;
+}
+body::-webkit-scrollbar{
+    display:none;
+}
